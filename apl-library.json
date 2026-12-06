@@ -1,0 +1,20 @@
+{
+  "name": "case_convert",
+  "package": "case_convert",
+  "version": "1.0.0",
+  "title": "مكتبة case_convert — مكتبة case_convert للغة APL للغة APL",
+  "description": "مكتبة case_convert للغة APL. كلمات عربية للغة APL تلف حزمة case_convert.",
+  "entry": "case_convert_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "case_convert"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "case_convert"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-case_convert"
+}
