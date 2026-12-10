@@ -3,7 +3,7 @@
  "package": "case_convert",
  "version": "1.0.0",
  "title": "مكتبة case_convert للغة APL",
- "description": "مكتبة case_convert للغة APL. كلمات عربية للغة APL تلف حزمة case_convert.",
+ "description": "تحويل حالة الأحرف في الأسماء بأسماء عربية: Pascal وsnake وتكبير الكلمة.",
  "entry": "case_convert_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
